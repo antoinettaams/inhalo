@@ -38,7 +38,7 @@ export default function Footer({ onOrder }: FooterProps) {
         <div>
           <h4 className="font-bold text-sm uppercase tracking-wider mb-4">Navigation</h4>
           <ul className="space-y-2 text-sm text-gray-400">
-            <li><a href="#produit" className="hover:text-white transition-colors">Notre Produit</a></li>
+            <li><a href="produits" className="hover:text-white transition-colors">Nos Produits</a></li>
             <li><a href="#comment" className="hover:text-white transition-colors">Comment ça marche</a></li>
             <li><a href="#temoignages" className="hover:text-white transition-colors">Témoignages</a></li>
             <li><a href="#faq" className="hover:text-white transition-colors">FAQ</a></li>

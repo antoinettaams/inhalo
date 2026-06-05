@@ -21,21 +21,21 @@ const FLAVORS = [
     desc: 'Fraîcheur intense...',
   },
   {
-    name: 'Mangue Tropicale',
+    name: 'Pastèque',
     image: '/images/mangue.png',
     color: '#D4924A',
     bg: '#FFF4E8',
     desc: 'Douceur fruitée...',
   },
   {
-    name: 'Citron-Gingembre',
+    name: 'Citron',
     image: '/images/citron.png',
     color: '#D4A820',
     bg: '#FEFCE8',
     desc: 'Tonifiant...',
   },
   {
-    name: 'Fraise des bois',
+    name: 'Fraise',
     image: '/images/fraise.png',
     color: '#E05080',
     bg: '#FFF0F4',
@@ -85,7 +85,7 @@ export default function BatonSaveursPage() {
                   <Image
                     src={
                       activeTab === 'baton'
-                        ? '/images/inhalo-baton.png'
+                        ? '/images/inhalo.png'
                         : '/images/saveurs.png'
                     }
                     alt={activeTab === 'baton' ? 'Bâton INHALO' : 'Capsules INHALO'}

@@ -51,7 +51,7 @@ const PackIllu = () => (
     <text x="192" y="93" textAnchor="middle" fill="white" fontSize="7" fontFamily="sans-serif">économies</text>
   </svg>
 )
-
+ 
 /* ─── Products data ─────────────────────────────────────────────────── */
 
 const products = [
@@ -60,7 +60,7 @@ const products = [
     name: 'Bâton INHALO + Saveurs',
     tagline: 'À la carte',
     badge: null,
-    image: '/images/inhalo-baton.png',
+    image: '/images/inhalo.png',
     priceBlock: (
       <div className="space-y-1">
         <p className="text-sm text-gray-500">
@@ -144,7 +144,7 @@ export default function ProduitsPage() {
                 </div>
 
                 {/* Illustration */}
-               <div className="relative w-full h-[320px] overflow-hidden">
+               <div className="relative w-full h-[350px] overflow-hidden">
                   <Image
                     src={p.image}
                     alt={p.name}
