@@ -1,0 +1,89 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #FAFAF5;
+  color: #1A1A1A;
+  font-family: 'DM Sans', 'Helvetica Neue', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary text-white font-bold py-4 px-8 rounded-full uppercase tracking-widest text-sm transition-all duration-300 hover:bg-primary-dark hover:shadow-lg hover:-translate-y-0.5 active:translate-y-0;
+  }
+  .btn-outline {
+    @apply border-2 border-primary text-primary font-bold py-4 px-8 rounded-full uppercase tracking-widest text-sm transition-all duration-300 hover:bg-primary hover:text-white;
+  }
+  .section-title {
+    @apply text-3xl md:text-4xl font-black text-charcoal text-center mb-4 leading-tight;
+  }
+  .section-subtitle {
+    @apply text-base md:text-lg text-gray-500 text-center mb-12 max-w-2xl mx-auto;
+  }
+  .card {
+    @apply bg-white rounded-2xl p-6 shadow-sm border border-gray-100;
+  }
+  .checkmark-item {
+    @apply flex items-start gap-3 text-base text-gray-700;
+  }
+  .green-check {
+    @apply flex-shrink-0 w-5 h-5 rounded-full bg-primary flex items-center justify-center mt-0.5;
+  }
+}
+
+/* Accordion animation */
+.accordion-content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.35s ease;
+}
+.accordion-content.open {
+  max-height: 500px;
+}
+
+/* Modal */
+.modal-overlay {
+  animation: fadeIn 0.25s ease;
+}
+.modal-box {
+  animation: slideUp 0.3s ease;
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Product image thumbnail active */
+.thumb-active {
+  @apply ring-2 ring-primary;
+}
+
+/* Timeline connector line */
+.timeline-line::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: #E5E7EB;
+  z-index: 0;
+}
