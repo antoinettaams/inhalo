@@ -15,7 +15,7 @@ const PACK_CONTENTS = [
     image: '/images/baton-pack.png',
     name: 'Le Bâton INHALO',
     desc: 'Acier inoxydable + bois naturel, flux d’air réglable.',
-    value: '18.000 FCFA',
+    value: '21.000 FCFA',
   },
   {
     image: '/images/capsules-pack.png',
@@ -108,11 +108,11 @@ export default function PackPage() {
               {/* Prix */}
               <div className="bg-primary-light rounded-2xl p-4">
                 <div className="flex items-baseline gap-3">
-                  <span className="text-4xl font-black text-charcoal">22 000 FCFA</span>
-                  <span className="text-lg text-gray-400 line-through">25 000 FCFA</span>
-                  <span className="bg-primary text-white text-xs font-bold px-2 py-1 rounded-full">-12%</span>
+                  <span className="text-4xl font-black text-charcoal">25 000 FCFA</span>
+                  <span className="text-lg text-gray-400 line-through">27 000 FCFA</span>
+                  <span className="bg-primary text-white text-xs font-bold px-2 py-1 rounded-full">-8%</span>
                 </div>
-                <p className="text-sm text-primary font-semibold mt-1">💳 Paiement à la livraison · Économisez 3 000 FCFA</p>
+                <p className="text-sm text-primary font-semibold mt-1">💳 Paiement à la livraison · Économisez 2 000 FCFA</p>
               </div>
 
               {/* Contenu du pack */}
@@ -141,8 +141,8 @@ export default function PackPage() {
                 </div>
                 <div className="mt-3 bg-cream rounded-xl p-3 flex items-center justify-between">
                   <span className="text-sm font-bold text-gray-500">Valeur totale</span>
-                  <span className="text-sm text-gray-400 line-through">22 000 FCFA</span>
-                  <span className="text-lg font-black text-primary">25 000 FCFA</span>
+                  <span className="text-sm text-gray-400 line-through">25 000 FCFA</span>
+                  <span className="text-lg font-black text-primary">27 000 FCFA</span>
                 </div>
               </div>
 

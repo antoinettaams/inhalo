@@ -5,7 +5,7 @@ import { useState, useEffect } from 'react'
 
 export interface ProductConfig {
   name: string
-  emoji?: string
+  emoji?: string 
   unitPrice: number
   /** Afficher le sélecteur de saveur ? */
   showFlavors: boolean
@@ -22,7 +22,7 @@ export interface ProductConfig {
 
 export const PRODUCT_BATON: ProductConfig = {
   name: 'Le Bâton INHALO',
-  unitPrice: 18000,
+  unitPrice: 21000,
   showFlavors: false,
 }
 
@@ -40,7 +40,7 @@ export const PRODUCT_SAVEURS: ProductConfig = {
 export const PRODUCT_PACK: ProductConfig = {
   name: 'Pack Starter Complet',
   emoji: '📦',
-  unitPrice: 22000,
+  unitPrice: 25000,
   showFlavors: true,
   flavorLabel: 'Saveur de départ souhaitée',
   flavorRequired: false,
@@ -256,7 +256,7 @@ export default function OrderModal({ isOpen, onClose, product = PRODUCT_PACK }: 
 
               {/* Note livreur */}
               <div>
-                <label className="block text-xs font-bold text-gray-600 uppercase tracking-wider mb-1.5">Note pour le livreur (optionnel)</label>
+                <label className="block text-xs font-bold text-gray-600 uppercase tracking-wider mb-1.5">Note pour le livreur ou concernant les saveurs(optionnel)</label>
                 <textarea rows={2} placeholder="Point de repère, heure de disponibilité..." value={form.note}
                   onChange={e => setForm({ ...form, note: e.target.value })}
                   className="w-full border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors resize-none"/>

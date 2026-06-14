@@ -113,7 +113,7 @@ export default function BatonSaveursPage() {
               <div className="grid grid-cols-2 gap-3">
                 <div className="bg-primary-light rounded-2xl p-4 text-center">
                   <p className="text-xs text-primary font-bold uppercase tracking-wider mb-1"> Le Bâton</p>
-                  <p className="text-2xl font-black text-charcoal">20 000 <span className="text-base font-bold">FCFA</span></p>
+                  <p className="text-2xl font-black text-charcoal">23 000 <span className="text-base font-bold">FCFA</span></p>
                   <p className="text-xs text-gray-400 mt-1">Acier inox + bois naturel</p>
                 </div>
                 <div className="bg-[#FFF4E8] rounded-2xl p-4 text-center">

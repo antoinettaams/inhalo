@@ -64,7 +64,7 @@ const products = [
     priceBlock: (
       <div className="space-y-1">
         <p className="text-sm text-gray-500">
-          <span className="text-xl font-black text-charcoal">20 000 FCFA</span> · le bâton
+          <span className="text-xl font-black text-charcoal">23 000 FCFA</span> · le bâton
         </p>
         <p className="text-sm text-gray-500">
           <span className="text-xl font-black text-charcoal">1 000 FCFA</span> · par sachet de saveur
@@ -89,10 +89,10 @@ const products = [
     image: '/images/kit.png',
     priceBlock: (
       <div className="flex items-baseline gap-2">
-        <span className="text-2xl font-black text-charcoal">22 000 FCFA</span>
-        <span className="text-sm text-gray-400 line-through">25 000 FCFA</span>
+        <span className="text-2xl font-black text-charcoal">25 000 FCFA</span>
+        <span className="text-sm text-gray-400 line-through">27 000 FCFA</span>
         <span className="text-xs font-black text-white bg-primary px-2 py-0.5 rounded-full">
-          -12%
+          -8%
         </span>
       </div>
     ),

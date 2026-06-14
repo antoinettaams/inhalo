@@ -9,12 +9,12 @@ const CITIES = [
 
 const FLAVORS = [
   { id: 'menthe',  label: 'Menthe Fraîche', color: '#2B9E6E', bg: '#E8F7F1' },
-  { id: 'mangue',  label: 'Mangue Tropicale', color: '#D4924A', bg: '#FFF4E8' },
-  { id: 'citron',  label: 'Citron-Gingembre', color: '#D4A820', bg: '#FEFCE8' },
-  { id: 'fraise',  label: 'Fraise des bois', color: '#E05080', bg: '#FFF0F4' },
+  { id: 'mangue',  label: 'Pastèque', color: '#D4924A', bg: '#FFF4E8' },
+  { id: 'citron',  label: 'Citron', color: '#D4A820', bg: '#FEFCE8' },
+  { id: 'fraise',  label: 'Fraise', color: '#E05080', bg: '#FFF0F4' },
 ]
 
-const PRICE_BATON   = 20000
+const PRICE_BATON   = 23000
 const PRICE_CAPSULE = 1000
 const FORMSPREE     = 'https://formspree.io/f/xykvqqzz'
 
@@ -95,7 +95,7 @@ export default function BatonSaveursModal({ isOpen, onClose }: Props) {
           telephone: `+229 ${form.phone}`,
           ville: form.city,
           adresse: form.address,
-          baton: wantBaton ? 'Oui — 20 000 FCFA' : 'Non',
+          baton: wantBaton ? 'Oui — 23 000 FCFA' : 'Non',
           capsules: flavorDetail,
           total: `${totalPrice.toLocaleString('fr-FR')} FCFA`,
           note: form.note || 'Aucune',
@@ -158,7 +158,7 @@ export default function BatonSaveursModal({ isOpen, onClose }: Props) {
                   </div>
                   <div className="flex items-center gap-3 flex-shrink-0">
                     <span className={`text-sm font-black ${wantBaton ? 'text-primary' : 'text-gray-500'}`}>
-                      20 000 FCFA
+                      23 000 FCFA
                     </span>
                     <div className={`w-6 h-6 rounded-full border-2 flex items-center justify-center transition-all ${
                       wantBaton ? 'bg-primary border-primary' : 'border-gray-300'
@@ -232,7 +232,7 @@ export default function BatonSaveursModal({ isOpen, onClose }: Props) {
                 {wantBaton && (
                   <div className="flex justify-between text-sm">
                     <span className="text-gray-600">Bâton INHALO</span>
-                    <span className="font-bold">20 000 FCFA</span>
+                    <span className="font-bold">23 000 FCFA</span>
                   </div>
                 )}
                 {FLAVORS.filter(f => flavorQty[f.id] > 0).map(f => (
@@ -339,7 +339,7 @@ export default function BatonSaveursModal({ isOpen, onClose }: Props) {
             {/* Récap commande */}
             <div className="bg-primary-light rounded-2xl p-4 text-left space-y-2 mb-6 text-sm">
               {wantBaton && (
-                <div className="flex justify-between"><span className="text-gray-500">🪵 Bâton INHALO</span><span className="font-bold">20 000 FCFA</span></div>
+                <div className="flex justify-between"><span className="text-gray-500">Bâton INHALO</span><span className="font-bold">23 000 FCFA</span></div>
               )}
               {FLAVORS.filter(f => flavorQty[f.id] > 0).map(f => (
                 <div key={f.id} className="flex justify-between">
