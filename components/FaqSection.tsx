@@ -7,7 +7,7 @@ export default function FaqSection() {
   const faqs = [
     {
       q: 'INHALO contient-il de la nicotine ?',
-      a: 'Non. INHALO ne contient absolument aucune nicotine, aucun goudron, aucune substance chimique nocive. Nos capsules sont composées uniquement d\'extraits naturels d\'arômes (menthe, mangue, citron, fraise) qui offrent une expérience sensorielle agréable sans créer de dépendance.',
+      a: 'Non. INHALO ne contient absolument aucune nicotine et aucune substance chimique nocive. Nos capsules sont composées uniquement d\'extraits naturels d\'arômes (menthe, mangue, citron, fraise) qui offrent une expérience sensorielle agréable sans créer de dépendance.',
     },
     {
       q: 'Est-ce que ça marche vraiment pour arrêter de fumer ?',
